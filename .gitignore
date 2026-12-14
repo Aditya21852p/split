@@ -1,0 +1,11 @@
+build*/
+out/
+cmake-build-*/
+*.exe
+*.o
+*.obj
+*.pdb
+.vscode/
+.idea/
+CMakeUserPresets.json
+push.ps1

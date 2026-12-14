@@ -1,0 +1,6 @@
+# Three flatmates and a weekend guest.
+people A, B, C, D
+
+A paid 900 for A, B, C
+B paid 400 for B, C, D
+C paid 251 for A, C

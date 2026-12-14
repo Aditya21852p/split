@@ -1,0 +1,8 @@
+# Road trip: two equal splits and one custom split.
+people Ana, Ben, Chitra
+
+Ana paid 2400 for Ana, Ben, Chitra
+Ben paid 1800 for Ana, Ben, Chitra
+
+# Chitra had the cheapest room, so this one is split by hand.
+Chitra paid 900 for Chitra 300, Ana 400, Ben 200
